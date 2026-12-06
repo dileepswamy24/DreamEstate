@@ -1,0 +1,6 @@
+{
+  "name": "Dream Estates",
+  "description": "Residential property valuation and Bengaluru housing market analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
